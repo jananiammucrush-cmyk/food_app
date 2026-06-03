@@ -1,0 +1,17 @@
+<h1>Online Food Ordering System</h1>
+
+<a href="/add/">Add Food</a>
+
+<a href="/logout/">Logout</a>
+
+<hr>
+
+    <h2>{{ food.name }}</h2>
+
+    <p>Price : ₹{{ food.price }}</p>
+
+    <p>{{ food.description }}</p>
+
+    <a href="/delete/{{ food.id }}">Delete</a>
+    
+    <hr>
